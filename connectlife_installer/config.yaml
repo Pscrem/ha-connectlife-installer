@@ -1,0 +1,20 @@
+name: ConnectLife Installer
+version: "1.0.0"
+slug: connectlife_installer
+description: Copia l'integrazione ConnectLife (e opzionalmente HACS) in custom_components. Avvialo, leggi il log, poi riavvia Home Assistant.
+arch:
+  - armv7
+  - armhf
+  - aarch64
+  - amd64
+startup: once
+boot: manual
+init: false
+map:
+  - type: homeassistant_config
+    read_only: false
+    path: /homeassistant
+options:
+  install_hacs: false
+schema:
+  install_hacs: bool
